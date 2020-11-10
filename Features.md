@@ -8,6 +8,8 @@ This extension aims to make working with the Electron codebase and `build-tools`
 
 Syncing and building are provided as commands in the command palette. Building gives a progress bar as it goes. Any errors encountered during building are shown as problems in the workspace, and will be shown in the files where they were encountered.
 
+[[https://github.com/dsanders11/vscode-electron-build-tools/blob/main/docs/images/features/build-tools-sync.gif|alt=build-tools Sync]]
+
 TODO - GIF
 
 ### Docs Linting and Helpers
@@ -42,7 +44,7 @@ Configs for `build-tools` are shown in the sidebar. The active config can be cha
 
 Patches are shown in the sidebar in a human-friendly manner. They're displayed in the order they are applied, and show the files changed by that patch. Clicking a file will open the diff view for that file. Patches can also be refreshed (that is, exported again).
 
-TODO - GIFS
+[[https://github.com/dsanders11/vscode-electron-build-tools/blob/main/docs/images/features/patches-view.gif|alt=Patches View]]
 
 ### Tests
 
