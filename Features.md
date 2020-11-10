@@ -36,7 +36,7 @@ It can also be extended to provide an open dialog for picking the Electron proje
 
 Configs for `build-tools` are shown in the sidebar. The active config can be changed, configs can be removed, and configs can be sanitized. Clicking on a config will open the file for viewing or manually editing. There is schema support for the config file which provides descriptions and suggestions.
 
-TODO - GIF
+[[https://github.com/dsanders11/vscode-electron-build-tools/blob/main/docs/images/features/build-tools-configs.gif|alt=build-tools configs]]
 
 ### Patches
 
@@ -58,4 +58,4 @@ TODO - GIFS
 
 The Electron documentation is shown in the sidebar in a human-friendly manner. The layout aims to replicate the layout on the Electron website, although that's a work in progress. Clicking items in the tree shows the rendered Markdown for human-friendly reading. Double clicking the rendered Markdown will open the file for editing.
 
-TODO - GIFS
+[[https://github.com/dsanders11/vscode-electron-build-tools/blob/main/docs/images/features/electron-documentation-view.gif|alt=Electron documentation view]]
