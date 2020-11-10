@@ -24,11 +24,11 @@ There's also a helper for prettifying Markdown tables in the source. This has no
 
 A debugger launch configuration is provided for debugging the native C++ code on Windows. This configuration pulls the executable name and root directory from `build-tools`, so it will use whichever `build-tools` config is active and does not require being manually edited.
 
-TODO - GIFS
+[[https://github.com/dsanders11/vscode-electron-build-tools/blob/main/docs/images/features/debugging-configuration.gif|alt=Debugging Configuration]]
 
 It can also be extended to provide an open dialog for picking the Electron project to run, but this requires some manual changes to the `launch.json` file.
 
-TODO - GIFS
+[[https://github.com/dsanders11/vscode-electron-build-tools/blob/main/docs/images/features/debugging-open-folder-dialog.gif|alt=Debugging Open Folder Dialog]]
 
 ## Activity Sidebar
 
