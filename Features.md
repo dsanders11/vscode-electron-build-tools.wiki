@@ -14,11 +14,11 @@ TODO - GIF
 
 In the `docs` directory, linting of relative links is provided. This ensures that links have a correct path to a file, and that the URL fragment is valid.
 
-TODO - GIFS
+[[https://github.com/dsanders11/vscode-electron-build-tools/blob/main/docs/images/features/docs-link-linting.gif|alt=Docs link linting]]
 
 There's also a helper for prettifying Markdown tables in the source. This has no affect on how they are rendered, but it makes it nicer for humans working with the docs.
 
-TODO - GIF
+[[https://github.com/dsanders11/vscode-electron-build-tools/blob/main/docs/images/features/markdown-prettify-table.gif|alt=Markdown prettify table]]
 
 ### Debugging
 
