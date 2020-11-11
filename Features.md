@@ -50,11 +50,11 @@ Patches are shown in the sidebar in a human-friendly manner. They're displayed i
 
 Tests are shown in the sidebar in a human-friendly manner. Currently only the main process (`spec-main`) and renderer (`spec`) tests are shown. The tests are parsed from the codebase and shown in nested tree form, with the ability to run only the tests at any specific level, from runner down to individual tests. Test files can be opened from this view as well.
 
-[[https://github.com/dsanders11/vscode-electron-build-tools/blob/main/docs/images/features/tests-view.gif|alt=TestsView]]
+[[https://github.com/dsanders11/vscode-electron-build-tools/blob/main/docs/images/features/tests-view.gif|alt=Tests View]]
 
 Errors that occur during a test are shown as problems in the workspace and in the file they occurred in.
 
-TODO - GIFS
+[[https://github.com/dsanders11/vscode-electron-build-tools/blob/main/docs/images/features/tests-running.gif|alt=Running Tests]]
 
 ### Electron Documentation
 
