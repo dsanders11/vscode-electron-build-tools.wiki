@@ -10,7 +10,7 @@ Syncing and building are provided as commands in the command palette. Building g
 
 [[https://github.com/dsanders11/vscode-electron-build-tools/blob/main/docs/images/features/build-tools-sync.gif|alt=build-tools Sync]]
 
-TODO - GIF
+[[https://github.com/dsanders11/vscode-electron-build-tools/blob/main/docs/images/features/build-tools-build.gif|alt=build-tools Build]]
 
 ### Docs Linting and Helpers
 
