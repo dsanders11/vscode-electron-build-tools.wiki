@@ -9,4 +9,3 @@
       * [Patches](Features#patches)
       * [Tests](Features#tests)
       * [Electron Documentation](Features#electron-documentation)
-* [Troubleshooting](Troubleshooting)
